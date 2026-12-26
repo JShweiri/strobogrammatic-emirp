@@ -26,4 +26,4 @@ The `--block` option skips the search and checks the supplied pair directly. Exp
 
 ---
 
-[Related project · A 495,044-digit reversible semiprime](https://github.com/JShweiri/emirpimes)
+[Related project · A 500,031-digit reversible semiprime](https://github.com/JShweiri/emirpimes)
